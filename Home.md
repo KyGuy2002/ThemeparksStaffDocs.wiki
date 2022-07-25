@@ -1,1 +1,1 @@
-Welcome to the McilStaffDocs wiki!
+# Welcome to the Themeparks Staff Docs!
