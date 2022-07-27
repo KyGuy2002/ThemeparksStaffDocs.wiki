@@ -9,6 +9,7 @@ Currently, the shop must be created in config.  Please contact an owner, or use 
 <details>
   <summary>**For Owners**</summary>
   Add a shop to the config of McbbThemeparksShops.  Pick an id, name, and list all the items by their ids.
+  Reload with `/reload-shops`
 </details>
 
 
@@ -18,7 +19,7 @@ New items must also be created in config.  Please contact an owner, or use `/add
 <details>
   <summary>**For Owners**</summary>
   Add a item to the config of McbbThemeparksShops.  Use a numerical id, add a name, description, item, model data, and price.
-
+  Reload with `/reload-shops`
 </details>
 
 
@@ -28,7 +29,7 @@ Items must be added to shops in config.  Please contact an owner, or use `/add-t
 <details>
   <summary>**For Owners**</summary>
   Add the item id to the list of items in the shop to the config of McbbThemeparksShops.
-
+  Reload with `/reload-shops`
 </details>
 
 
