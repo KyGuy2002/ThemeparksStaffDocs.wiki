@@ -41,4 +41,4 @@ Use ArmorStandTools to position the item.  Put the item (bought from any shop gu
 
 
 ## Remove The Purchase Prompt From A Shelf Item
-Use `/setshoptrigger -1` while pointing at the armor stand wearing the item.  Make sure to set it back up once your done!
+Use `/setshoptrigger remove` while pointing at the armor stand wearing the item.  Make sure to set it back up once your done!
