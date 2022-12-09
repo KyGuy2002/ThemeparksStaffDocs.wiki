@@ -24,7 +24,7 @@ New items must also be created in config.  Please contact an owner, or use `/add
 
 
 ## Adding Items To Shop
-Items must be added to shops in config.  Please contact an owner, or use `/add-task` in discord and select `Themeparks > Add Ride/Shop To Phone`.
+Items must be added to a shop in config.  Please contact an owner, or use `/add-task` in discord and select `Themeparks > Add Ride/Shop To Phone`.
 
 <details>
   <summary>**For Owners**</summary>

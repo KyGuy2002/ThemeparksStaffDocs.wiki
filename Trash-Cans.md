@@ -3,11 +3,10 @@
 Trash cans are a clickable model.
 
 ## Creating A Trash Can
-Place a fence post where you want the trash can.
-Put the trash can model on an armor stands head with ArmorStandTools.  Make sure to straighten the armor stand's head perfectly.
-Set the armor stand to invisible, but **Not** invulnerable.
-Use `/settrashcan` while pointing at the armor stand to make it work.
+Stand on the block where you want the trash can, facing the direction you want the flaps to be,
+and run `/edit-trash-can add <model-data>`.  
+Set the `<model-data>` to whatever the model data of the trash can you want is.  
 
 
-## Removing The GUI
-Point at the trash can and use `/settrashcan remove` to remove the gui.  Make sure to set it back up when your done!
+## Removing A Trash Can
+Stand inside the trash can as much as you can, and run `/edit-trash-can remove`.
