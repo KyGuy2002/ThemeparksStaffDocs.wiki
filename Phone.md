@@ -2,7 +2,7 @@
 Lands, rides, shops, and other locations can be added to the phone.
 
 
-## Adding A Location
+## Editing A Location
 You can add a location via config or an in game command.
 
 ### Via Config
