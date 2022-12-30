@@ -1,5 +1,6 @@
 # Ride Boarding
 A ride boarding system can be setup easily!
+**NOTE:** Make sure to create a ride file for the ride this station is for!  
 
 
 ## How it works
